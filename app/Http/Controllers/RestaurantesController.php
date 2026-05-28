@@ -4,12 +4,12 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 
-class CalculadoraController extends Controller
+class RestaurantesController extends Controller
 {
     //
     public function index()
     {
-        return view('calculadora',['resultado' => null]);
+        return view('restaurantes',['resultado' => null]);
     }
 
     public function suma(Request $request){

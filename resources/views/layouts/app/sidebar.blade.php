@@ -19,11 +19,44 @@
                     wire:navigate>
                     {{ __('Dashboard') }}
                 </flux:sidebar.item>
-                <flux:sidebar.item icon="users"wire:navigate>{{ __('Users') }}
+                <flux:sidebar.item icon="building-storefront" :href="route('locales.index')"
+                    :current="request()->routeIs('locales.*')" wire:navigate>
+                    {{ __('Restaurantes') }}
                 </flux:sidebar.item>
-                <flux:sidebar.item icon="inbox"wire:navigate>{{ __('Products') }}
+                <flux:sidebar.item icon="grip-vertical" :href="route('tipos-locales.index')"
+                    :current="request()->routeIs('tipos-locales.*')" wire:navigate>
+                    {{ __('Tipos de Locales') }}
                 </flux:sidebar.item>
-                <flux:sidebar.item icon="calculator" :href="route('calculadora')"wire:navigate>{{ __('Calculadora') }}
+                <flux:sidebar.item icon="apple" :href="route('categorias.index')"
+                    :current="request()->routeIs('categorias.*')" wire:navigate>
+                    {{ __('Categorias') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="shopping-bag" :href="route('productos.index')"
+                    :current="request()->routeIs('productos.*')" wire:navigate>
+                    {{ __('Productos') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="tag" :href="route('categorias-productos.index')"
+                    :current="request()->routeIs('categorias-productos.*')" wire:navigate>
+                    {{ __('Categorias de Productos') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="adjustments-horizontal" :href="route('opciones-productos.index')"
+                    :current="request()->routeIs('opciones-productos.*')" wire:navigate>
+                    {{ __('Opciones de Productos') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="motorbike" :href="route('riders.index')"
+                    :current="request()->routeIs('riders.*')" wire:navigate>
+                    {{ __('Repartidores') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="user" :href="route('clientes.index')"
+                    :current="request()->routeIs('clientes.*')" wire:navigate>
+                    {{ __('Clientes') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="clipboard-document-list" :href="route('pedidos.index')"
+                    :current="request()->routeIs('pedidos.*')" wire:navigate>
+                    {{ __('Pedidos') }}
+                </flux:sidebar.item>
+                <flux:sidebar.item icon="users" wire:navigate>
+                    {{ __('Users') }}
                 </flux:sidebar.item>
             </flux:sidebar.group>
         </flux:sidebar.nav>
